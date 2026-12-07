@@ -10,6 +10,11 @@ Personal Claude mods, bundled into a single plugin so one install brings them al
   goes away. Groups like "Ran 3 shell commands" are unfolded so each command
   gets its own entry.
 
+- **auto-update**: every 30 minutes, checks GitHub for a newer commit. When
+  there is one, a single session runs `claude plugin marketplace update` and
+  `claude plugin update`, and every open session then runs `/reload-plugins`
+  when idle. Works in sessions that had rp-mods loaded when they started.
+
 ## Install
 
 At the prompt of a terminal session:
