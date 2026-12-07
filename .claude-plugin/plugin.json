@@ -1,0 +1,8 @@
+{
+  "name": "rp-mods",
+  "version": "0.1.0",
+  "description": "Personal Claude mods, bundled into one plugin",
+  "author": { "name": "rphillipsz" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

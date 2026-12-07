@@ -1,0 +1,6 @@
+{
+  "name": "rp-mods",
+  "owner": { "name": "rphillipsz" },
+  "description": "Personal Claude mods",
+  "plugins": [{ "name": "rp-mods", "source": "./" }]
+}
